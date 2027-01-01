@@ -192,29 +192,27 @@ unirecord/
 
 ## 6. Team Members & Ownership Matrix (Group I)
 
-Headcount: Squad 1 (5) + Squad 2 (4) + Squad 3 (5) + Squad 4 (5) = 19 members.
-
-| Role ID | Squad | Role Title | Primary Owned Paths | GitHub Username |
-| --- | --- | --- | --- | --- |
-| **R01** | S1: Platform & API | Team Lead, Scrum Master & Architect | `.github/`, `backend/app/main.py`, `docs/adr/`, `docs/scrum/` | `@<username>` |
-| **R02** | S1: Platform & API | PostgreSQL 18 Schema & Migration Eng. | `backend/migrations/`, `backend/app/db/` | `@<username>` |
-| **R03** | S1: Platform & API | Identity, RBAC & Delegation Eng. | `backend/app/modules/auth/` | `@<username>` |
-| **R04** | S1: Platform & API | Workflow State Machine & SLA Eng. | `backend/app/modules/workflow/` | `@<username>` |
-| **R05** | S1: Platform & API | Canonical Vault & Integration Eng. | `backend/app/modules/records/`, `.../integrations/` | `@<username>` |
-| **R06** | S2: OCR, Validation & Crypto | Born-Digital PDF Parser Eng. | `backend/app/modules/ocr/pdf_parser.py` | `@<username>` |
-| **R07** | S2: OCR, Validation & Crypto | Scanned Receipt OCR Pipeline Eng. | `backend/app/modules/ocr/receipt_ocr.py`, `.../workers/` | `@<username>` |
-| **R08** | S2: OCR, Validation & Crypto | Deterministic Validation Engine Eng. | `backend/app/modules/validation/` | `@<username>` |
-| **R09** | S2: OCR, Validation & Crypto | Crypto Signing, QR & Audit Ledger Eng. | `backend/app/modules/signing/`, `.../audit/` | `@<username>` |
-| **R10** | S3: Frontend & UX | Frontend Lead & Design System Eng. | `frontend/src/components/`, `frontend/src/api/` | `@<username>` |
-| **R11** | S3: Frontend & UX | Student Self-Service Portal Eng. | `frontend/src/features/student/` | `@<username>` |
-| **R12** | S3: Frontend & UX | Departmental Review Console Eng. | `frontend/src/features/department/` | `@<username>` |
-| **R13** | S3: Frontend & UX | Faculty & Records Unit Console Eng. | `frontend/src/features/faculty/`, `.../records/` | `@<username>` |
-| **R14** | S3: Frontend & UX | Notifications, Analytics & A11y Eng. | `frontend/src/features/analytics/`, `.../notifications/` | `@<username>` |
-| **R15** | S4: Compliance, QA, DevOps & Research | NDPA 2023 / GAID (2025) & DSR Eng. | `backend/app/modules/dsr/`, `docs/compliance-ndpa/` | `@<username>` |
-| **R16** | S4: Compliance, QA, DevOps & Research | Security & Pen-Testing Eng. | `tests/security/`, `SECURITY.md` | `@<username>` |
-| **R17** | S4: Compliance, QA, DevOps & Research | Automated QA & Test Lead | `tests/e2e/`, `tests/load/`, `fixtures/` | `@<username>` |
-| **R18** | S4: Compliance, QA, DevOps & Research | DevOps, Docker & Deployment Eng. | `infra/`, `docker-compose*.yml`, `.github/workflows/` | `@<username>` |
-| **R19** | S4: Compliance, QA, DevOps & Research | Fieldwork, Docs & UAT Eng. | `docs/fieldwork/`, `docs/diagrams/`, `docs/user-manuals/` | `@<username>` |
+| Role ID | Squad | Role Title | Member | Primary Owned Paths | GitHub Username |
+| --- | --- | --- | --- | --- | --- |
+| **R01** | S1: Platform & API | Team Lead, Scrum Master & Architect | Tom Dominion Uduak | `.github/`, `backend/app/main.py`, `docs/adr/`, `docs/scrum/`, `backend/migrations/`, `backend/app/db/` | `@DMinor279` |
+| **R02** | S1: Platform & API | Integration Testing Eng. | Abang ThankGod Michael | `tests/backend/integration/` | `@tgbandz` |
+| **R03** | S1: Platform & API | Identity, RBAC & Delegation Eng. | Asuquo Favour Idorenyin | `backend/app/modules/auth/` | `@<username>` |
+| **R04** | S1: Platform & API | Identity & Access Security Eng. | Mfonabasi Chosen Joshua | Auth tests (with R03, R16) | `@mfonabasichosen` |
+| **R05** | S1: Platform & API | Canonical Vault & Integration Eng. | Bebebaraseigha Shalom Bolo | `backend/app/modules/records/`, `.../integrations/`, `infra/`, `docker-compose*.yml`, `.github/workflows/` | `@shalombebx` |
+| **R06** | S2: OCR, Validation & Crypto | Born-Digital PDF Parser Eng. | Enoch Daniel Elijah | `backend/app/modules/ocr/pdf_parser.py` | `@Enochgif` |
+| **R07** | S2: OCR, Validation & Crypto | Scanned Receipt OCR Pipeline Eng. | Udunwoke Obinna Samuel | `backend/app/modules/ocr/receipt_ocr.py`, `.../workers/` | `@Gentle-obi` |
+| **R08** | S2: OCR, Validation & Crypto | Deterministic Validation Engine Eng. | Essien Jonathan Victor | `backend/app/modules/validation/`, `backend/app/modules/workflow/` | `@Jonzing20` |
+| **R09** | S2: OCR, Validation & Crypto | Crypto Signing, QR & Audit Ledger Eng. | Divine Emem Timothy | `backend/app/modules/signing/`, `.../audit/` | `@dee23118` |
+| **R10** | S3: Frontend & UX | Frontend Lead & Design System Eng. | Eddy Edet John | `frontend/src/components/`, `frontend/src/api/` | `@<username>` |
+| **R11** | S3: Frontend & UX | Student Self-Service Portal Eng. | Goodnews Uko Udoffia | `frontend/src/features/student/` | `@goodnewsudoffia63-jpg` |
+| **R12** | S3: Frontend & UX | Departmental Review Console Eng. | Kufre Michael Udoette | `frontend/src/features/department/` | `@<username>` |
+| **R13** | S3: Frontend & UX | Faculty & Records Unit Console Eng. | Testimony Chukwuemeka | `frontend/src/features/faculty/`, `.../records/` | `@testimonycmk` |
+| **R14** | S3: Frontend & UX | Notifications, Analytics & A11y Eng. | Edet Samuel Ntienseabasi | `frontend/src/features/analytics/`, `.../notifications/` | `@TRUCEPRETON` |
+| **R15** | S4: Compliance, QA, DevOps & Research | NDPA 2023 / GAID (2025) & DSR Eng. | Bassey Edikan Henshaw | `backend/app/modules/dsr/`, `docs/compliance-ndpa/` | `@Bassey010` |
+| **R16** | S4: Compliance, QA, DevOps & Research | Security & Pen-Testing Eng. | Adesite Solomon Adeolu | `tests/security/`, `SECURITY.md` | `@solomonadesite-spec` |
+| **R17** | S4: Compliance, QA, DevOps & Research | Automated QA & Test Lead | Onu Obinna Vincent | `tests/e2e/`, `tests/load/`, `fixtures/` | `@obinna1-rgb` |
+| **R18** | S4: Compliance, QA, DevOps & Research | Functional & Regression Testing Eng. | Goodness Solomon Anietie | `tests/backend/unit/` | `@Goodness381` |
+| **R19** | S4: Compliance, QA, DevOps & Research | Fieldwork, Docs & UAT Eng. | Akpanusong Dorcas | `docs/fieldwork/`, `docs/diagrams/`, `docs/user-manuals/` | `@<username>` |
 
 ---
 
